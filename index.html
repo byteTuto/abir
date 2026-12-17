@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إلى عبير</title>
+<meta name="claude:search" content="A romantic surprise page in Arabic for a wife named Abir. It opens with a sealed envelope; tapping it reveals a couple photo, a love letter, a live counter of days since the engagement, and tap-to-reveal reasons for love. Soft rose and gold palette, like a love letter or digital greeting card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbeef0,#1d1216);--ink:light-dark(#3a1f27,#f6e6ea);--rose:light-dark(#e7a3b5,#c97790);--deep:light-dark(#8e3b55,#f1b6c8);--gold:light-dark(#b8862f,#e3b864);--card:light-dark(#fff,#2a1a20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 Tajawal,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Aref Ruqaa",serif;font-weight:700;line-height:1.2;margin:0;color:var(--deep)}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#gate{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,light-dark(#fff5f7,#3a2029),var(--bg));transition:opacity .9s,visibility .9s;padding:20px;text-align:center}
+#gate.gone{opacity:0;visibility:hidden}
+#env{background:none;border:0;padding:0;display:grid;justify-items:center;gap:22px;color:var(--ink)}
+.env{position:relative;width:min(300px,78vw);aspect-ratio:3/2;background:light-dark(#f4c9d4,#7a3a4e);border-radius:10px;box-shadow:0 20px 50px #8e3b5544;animation:float 3s ease-in-out infinite}
+.env::before{content:"";position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 58%);background:light-dark(#eab0c0,#8f4860);border-radius:10px}
+.seal{position:absolute;left:50%;top:50%;translate:-50% -30%;width:58px;height:58px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:#fff;font:700 26px "Aref Ruqaa",serif;box-shadow:0 4px 12px #0003}
+.tap{font-size:18px;color:var(--deep)}
+@keyframes float{50%{transform:translateY(-8px)}}
+</style>
+<div id="gate">
+  <button id="env" aria-label="افتحي الرسالة">
+    <h1 style="font-size:clamp(34px,8vw,52px)">إلى عبير</h1>
+    <span class="env"><span class="seal">ع</span></span>
+    <span class="tap">رسالة صغيرة لكِ… اضغطي لفتحها ♡</span>
+  </button>
+</div>
+
+<style>
+.hero{position:relative;min-height:88vh;display:grid;align-items:end;color:#fff;background:#2a1a20 url(photo.jpg) center 35%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#3a1f27f0 5%,#3a1f2700 60%)}
+.hero div{position:relative;z-index:1;padding:28px 20px 44px;max-width:1240px;margin:0 auto;width:100%;text-align:center}
+.hero h1{color:#fff;font-size:clamp(40px,9vw,72px)}
+.hero p{margin:6px 0 0;font-size:clamp(17px,2.6vw,21px);opacity:.95}
+</style>
+<header class="hero">
+  <div>
+    <h1>أحبكِ يا عبير</h1>
+    <p>منذ 26 يوليو 2025… وأنتِ أجمل ما في أيامي</p>
+  </div>
+</header>
+
+<style>
+section{padding:56px 20px}
+.wrap{max-width:720px;margin:0 auto}
+.letter{background:var(--card);border-radius:18px;padding:clamp(24px,5vw,44px);box-shadow:0 14px 40px #8e3b551f;border-top:4px solid var(--rose)}
+.letter h2{font-size:clamp(30px,6vw,42px);margin-bottom:14px}
+.letter p{margin:0 0 14px}
+.sign{text-align:left;font:700 26px "Aref Ruqaa",serif;color:var(--deep);margin-top:20px}
+</style>
+<section>
+  <div class="wrap letter">
+    <h2>حبيبتي عبير،</h2>
+    <p>لا توجد مناسبة اليوم، ولا أحتاج إلى مناسبة لأقول لكِ إنني أحبك. أردتُ فقط أن تعرفي أنكِ في قلبي في كل لحظة، في الصباح حين أستيقظ، وفي المساء حين أعود إليكِ.</p>
+    <p>منذ يوم خطوبتنا تغيّرت حياتي. صار للأيام طعمٌ آخر، وصار للبيت دفءٌ لا أجده في أي مكان غير قربك. ابتسامتك تُنسيني تعب الدنيا، وصوتك هو أجمل ما أسمع.</p>
+    <p>شكرًا لأنكِ اخترتِني، وشكرًا على صبرك وحنانك وقلبك الطيب. أعدكِ أن أبقى سندك، وأن أحاول كل يوم أن أستحق حبك.</p>
+    <p>كما كُتب خلفنا في ذلك اليوم: معًا… نحن أجمل.</p>
+    <p class="sign">زوجك الذي يحبك ♡</p>
+  </div>
+</section>
+
+<style>
+.count{background:var(--deep);color:light-dark(#fff,#1d1216);text-align:center}
+.count h2{color:inherit;font-size:clamp(26px,5vw,36px)}
+.nums{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 34px;margin-top:22px}
+.nums b{display:block;font:700 clamp(46px,11vw,80px)/1 Tajawal,sans-serif}
+.nums span{font-size:16px;opacity:.85}
+</style>
+<section class="count">
+  <div class="wrap">
+    <h2>معًا منذ</h2>
+    <div class="nums">
+      <div><b id="d"></b><span>يومًا</span></div>
+      <div><b id="h"></b><span>ساعة</span></div>
+      <div><b id="m"></b><span>دقيقة</span></div>
+    </div>
+    <p style="margin:18px 0 0;opacity:.9">وكل دقيقة منها معكِ تستحق</p>
+  </div>
+</section>
+
+<style>
+.why h2{text-align:center;font-size:clamp(30px,6vw,42px);margin-bottom:8px}
+.why .sub{text-align:center;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.r{min-height:120px;border:0;border-radius:16px;background:var(--card);color:var(--ink);padding:18px;box-shadow:0 8px 24px #8e3b5514;transition:transform .3s,background .3s}
+.r:hover{transform:translateY(-3px)}
+.r .q{font:700 34px "Aref Ruqaa",serif;color:var(--rose)}
+.r .a{display:none;font-size:17px}
+.r.open{background:var(--rose);color:light-dark(#3a1f27,#1d1216)}
+.r.open .q{display:none}.r.open .a{display:block}
+</style>
+<section class="why">
+  <div class="wrap" style="max-width:1000px">
+    <h2>لماذا أحبك؟</h2>
+    <p class="sub">اضغطي على كل قلب</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+footer{text-align:center;padding:40px 20px 60px}
+footer p{font:700 clamp(28px,6vw,40px) "Aref Ruqaa",serif;color:var(--gold);margin:0}
+#more{margin-top:18px;border:2px solid var(--deep);background:none;color:var(--deep);border-radius:40px;padding:10px 26px;min-height:44px}
+.heart{position:fixed;bottom:-40px;font-size:24px;color:var(--rose);pointer-events:none;animation:up 4s linear forwards;z-index:4}
+@keyframes up{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+<footer>
+  <p>معًا… نحن أجمل</p>
+  <button id="more">أرسلي لي قلبًا ♡</button>
+</footer>
+
+<script>
+{
+const reasons=["لأن ابتسامتك تضيء يومي","لأن قلبك أطيب قلب عرفته","لأنكِ صديقتي قبل أن تكوني زوجتي","لأن معكِ أشعر أنني في بيتي","لأنكِ تصبرين عليّ وتفهمينني","لأنكِ أجمل في عيني كل يوم","لأن ضحكتك هي موسيقاي المفضلة","لأنكِ أنتِ… ببساطة"];
+const grid=document.getElementById('grid');
+grid.innerHTML=reasons.map(t=>`<button class="r"><span class="q">♡</span><span class="a">${t}</span></button>`).join('');
+grid.addEventListener('click',e=>{const b=e.target.closest('.r');if(b){b.classList.toggle('open');burst(3)}});
+
+const start=new Date(2025,6,26);
+const ar=n=>String(n);
+function tick(){const s=Math.max(0,Date.now()-start),m=Math.floor(s/6e4);
+document.getElementById('d').textContent=ar(Math.floor(m/1440));
+document.getElementById('h').textContent=ar(Math.floor(m/60)%24);
+document.getElementById('m').textContent=ar(m%60)}
+tick();setInterval(tick,15000);
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function burst(n){if(still)return;for(let i=0;i<n;i++){const h=document.createElement('span');h.className='heart';h.textContent='♥';h.style.left=Math.random()*95+'vw';h.style.animationDelay=Math.random()*.8+'s';h.style.fontSize=16+Math.random()*22+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),5000)}}
+
+document.getElementById('env').addEventListener('click',()=>{document.getElementById('gate').classList.add('gone');burst(24)});
+document.getElementById('more').addEventListener('click',()=>burst(16));
+}
+</script>
+</body>
+</html>
